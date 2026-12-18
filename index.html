@@ -1,77 +1,235 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Всесвіт у фокусі — Дослідження далекого космосу</title>
-    <link rel="stylesheet" href="style.css">
+  <!-- Крок 1.3: Директива кодування та керування областю перегляду -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Пошукові мета-теги (SEO) -->
+  <title>Dark Souls III — Путівник по світу Лотріка та босах</title>
+  <meta name="description" content="Інформаційний портал про гру Dark Souls III: огляд похмурого світу Лотріка, гайд по легендарних босах, локаціях та графік кооперативних рейдів.">
+  <meta name="keywords" content="Dark Souls 3, Лотрік, Володарі Попелу, боси Dark Souls, FromSoftware, Хранителі Безодні, екшн-RPG">
+  <meta name="author" content="Студент групи ІПЗ">
+  
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <div class="logo">КосмоСвіт</div>
-        <nav>
-            <a href="#hero">Про проєкт</a>
-            <a href="#telescopes">Телескопи</a>
-            <a href="#gallery">Галерея</a>
-            <a href="#contacts">Контакти</a>
-        </nav>
-    </header>
+  <!-- Фіксована шапка та навігація -->
+  <header id="main-header" class="site-header">
+    <div class="container header-content header-container">
+      <a href="#hero-section" class="logo">DARK SOULS <span>III</span></a>
+      <nav class="main-nav" aria-label="Головне меню сайту">
+        <ul class="nav-list">
+          <li><a href="#about">Про гру</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#features">Локації</a></li>
+          <li><a href="#schedule">Рейди</a></li>
+          <li><a href="#feedback">Зворотний зв'язок</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <section id="hero" class="hero-section">
-            <h1>Вікна у Всесвіт: Нова ера астрономії</h1>
-            <p>Сучасні технології, які змінюють наше уявлення про простір і час.</p>
-        </section>
+  <!-- Головний стрижневий контейнер -->
+  <main id="main-content">
+    
+    <!-- Секція 1: Головний екран -->
+    <section id="hero-section" class="hero page-section">
+      <div class="container hero-overlay">
+        <h1 id="page-title">Попіл шукає жар</h1>
+        <h2 class="hero-subtitle">Фінальна глава темного фентезі від FromSoftware</h2>
+        <p class="intro">
+          Пориньте у похмурий світ <span class="highlight">Лотріка</span>, де Перше Полум'я згасає, 
+          а стародавні Володарі Попелу покинули свої трони.
+        </p>
+        <a href="#about" class="btn-primary">Дізнатися більше</a>
+      </div>
+    </section>
 
-        <section id="telescopes">
-            <h2>Легендарні космічні обсерваторії</h2>
-            
-            <article class="card">
-                <div class="gallery-item">
-                    <img src="OIP.jfif" alt="Оптичний космічний телескоп Хаббл на навколоземній орбіті на тлі Землі">
-                </div>
-                <h3>Телескоп «Хаббл»</h3>
-                <p>Понад 30 років роботи на орбіті, тисячі унікальних знімків та переворот у космології.</p>
-            </article>
+    <!-- Секція 2: Про гру + довідковий блок <aside> -->
+    <section id="about" class="page-section">
+      <div class="container">
+        <h2 class="section-title">Про світ Лотріка</h2>
+        
+        <article class="card relative-card">
+          <span class="badge">ГРА РОКУ</span>
+          <img 
+            src="hero-bg.jpg" 
+            alt="Воїн у лицарських обладунках біля згасаючого багаття на тлі руїн замку Лотрік" 
+            class="hero-feature-img"
+          >
+          <p class="section-desc">
+            <strong>Dark Souls III</strong> — це фінальна глава культової серії екшн-RPG від студії 
+            <em>FromSoftware</em>. На вас чекають безкомпромісні битви на мечах, похмура готична 
+            архітектура та випробування, які перевірять вашу витримку на міцність. 
+            Лише <span class="highlight">Негорілий</span> здатний повернути попіл на трони.
+          </p>
 
-            <article class="card">
-                <div class="gallery-item">
-                    <img src="oip1.jfif" alt="Космічний інфрачервоний телескоп Джеймс Вебб із розгорнутим золотим дзеркалом">
-                </div>
-                <h3>Телескоп «Джеймс Вебб»</h3>
-                <p>Найсучасніша інфрачервона обсерваторія, що здатна побачити перші галактики після Великого вибуху.</p>
-            </article>
+          <aside class="lore-aside" aria-label="Короткий словничок термінів">
+            <h3>Короткий словничок термінів Лотріка</h3>
+            <p>
+              <strong>Негорілий (Ashen One)</strong> — головний герой гри, який не зміг стати Повелителем Попелу у минулому, але воскрес, щоб повернути інших володарів на їхні трони. 
+              <strong>Багаття (Bonfire)</strong> — місце відпочинку, відновлення фляг Естусу та переміщення між локаціями.
+            </p>
+          </aside>
+        </article>
+      </div>
+    </section>
 
-            <aside class="info-note">
-                <h4>Корисна порада для спостережень</h4>
-                <p>Якщо ви хочете побачити супутники Юпітера або кільця Сатурна у звичайний аматорський телескоп, обирайте безмісячні ночі далеко від міського світлового забруднення (смогу).</p>
-            </aside>
-        </section>
+    <!-- Секція 3: Галерея на CSS Grid -->
+    <section id="gallery" class="page-section">
+      <div class="container">
+        <h2 class="section-title">Галерея Володарів Попелу</h2>
+        <p class="section-desc">Найвизначніші супротивники, яких ви зустрінете на шляху до Першого Полум'я:</p>
+        
+        <div class="grid-gallery">
+          <figure class="grid-item gallery-item">
+            <img 
+              src="boss-abyss.jpg" 
+              alt="Хранителі Безодні у гостроверхих шоломах із дворучними мечами на палаючій арені"
+            >
+            <figcaption>Хранителі Безодні</figcaption>
+          </figure>
 
-        <section id="gallery">
-            <h2>Знімки глибокого космосу</h2>
-            <div class="grid-gallery">
-                <div class="gallery-item">
-                    <img src="oip2.jfif" alt="Стовпи творіння у туманності Орла, зняті в інфрачервоному діапазоні">
-                </div>
-                <div class="gallery-item">
-                    <img src="OIP.jfif" alt="Телескоп Хаббл на орбіті">
-                </div>
-                <div class="gallery-item">
-                    <img src="oip1.jfif" alt="Телескоп Джеймс Вебб у космосі">
-                </div>
-            </div>
-        </section>
-    </main>
+          <figure class="grid-item gallery-item relative-card">
+            <span class="badge">БОС DLC</span>
+            <img 
+              src="boss-nameless.jpg" 
+              alt="Безіменний Король зі списом блискавки верхи на штормовому драконі серед хмар"
+            >
+            <figcaption>Безіменний Король</figcaption>
+          </figure>
 
-    <footer id="contacts">
-        <p>© 2026 Всі права захищені. Розробка наскрізного проєкту.</p>
-        <p>Виконав: <strong>Шевченко Тарас</strong> | Дисципліна: Основи web-розробки</p>
-        <p>Контакти: <a href="mailto:taras.shevchenko@example.com">taras.shevchenko@example.com</a></p>
-    </footer>
+          <figure class="grid-item gallery-item">
+            <img 
+              src="boss-gael.jpg" 
+              alt="Лицар-раб Ґейл у червоному пошарпаному плащі посеред попелястої пустелі на краю світу"
+            >
+            <figcaption>Лицар-раб Ґейл</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
 
-    <a href="#" class="btn-to-top" aria-label="Повернутися вгору">↑</a>
+    <!-- Секція 4: Локації -->
+    <section id="features" class="page-section">
+      <div class="container">
+        <h2 class="section-title">Локації та випробування Лотріка</h2>
+        <article class="card">
+          <ul class="lore-list">
+            <li><strong>Висока стіна Лотріка</strong> — початкова цитадель, де панує <em>Вордт із Холодної долини</em>.</li>
+            <li><strong>Поселення нежиті</strong> — похмурі землі біля підніжжя замку.</li>
+            <li><strong>Ірітілл Холодної долини</strong> — місячне місто, охоронюване <em>Понтифіком Саліваном</em>.</li>
+            <li><strong>Архіви Великого Герцога</strong> — сховище заборонених знань та <span class="highlight">Кристалічної магії</span>.</li>
+          </ul>
+          <p class="center-link">
+            Детальну карту світу можна переглянути на 
+            <a href="https://fextralife.com" target="_blank" rel="noopener noreferrer">офіційній вікі-енциклопедії Dark Souls III</a>.
+          </p>
+        </article>
+      </div>
+    </section>
 
-</body>
-</html>
+    <!-- Секція 5: Таблиця рейдів -->
+    <section id="schedule" class="page-section">
+      <div class="container">
+        <h2 class="section-title">Розклад кооперативних рейдів</h2>
+        <article class="card relative-card">
+          <span class="badge">ОНЛАЙН</span>
+          <div class="table-responsive">
+            <table>
+              <caption>Графік призову фантомів на тиждень</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Час / Етап</th>
+                  <th scope="col">Понеділок</th>
+                  <th scope="col">Вівторок</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1 рейд (18:00 – 19:20)</th>
+                  <td>Зачистка Високої стіни Лотріка</td>
+                  <td>Полювання на Хранителів Безодні</td>
+                </tr>
+                <tr>
+                  <th scope="row">2 рейд (19:35 – 20:55)</th>
+                  <td>Катакомби Картуса та Тліюче озеро</td>
+                  <td>Битва з Понтифіком Саліваном</td>
+                </tr>
+                <tr>
+                  <th scope="row">Перерва (20:55 – 21:25)</th>
+                  <td colspan="2" class="break-cell">Велика перерва біля Багаття (Відновлення Естусу)</td>
+                </tr>
+                <tr>
+                  <th scope="row">3 рейд (21:25 – 22:45)</th>
+                  <td>Штурм Анор Лондо</td>
+                  <td>Пік Архідракона: Безіменний Король</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Секція 6: Форма зворотного зв'язку -->
+    <section id="feedback" class="page-section">
+      <div class="container">
+        <h2 class="section-title">Залишити відгук про гру</h2>
+        
+        <form action="#" method="POST" class="feedback-form">
+          <div class="form-group">
+            <label for="user-name">Ваше ім'я або нікнейм *</label>
+            <input 
+              type="text" 
+              id="user-name" 
+              name="user_name" 
+              placeholder="Наприклад: Солер із Астори" 
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="user-email">Електронна пошта *</label>
+            <input 
+              type="email" 
+              id="user-email" 
+              name="user_email" 
+              placeholder="ashen.one@lothric.com" 
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="boss-select">Ваш улюблений бос у Dark Souls III</label>
+            <select id="boss-select" name="favorite_boss">
+              <option value="" disabled selected>--- Оберіть варіант ---</option>
+              <option value="abyss_watchers">Хранителі Безодні</option>
+              <option value="nameless_king">Безіменний Король</option>
+              <option value="gael">Лицар-раб Ґейл</option>
+              <option value="soul_of_cinder">Душа Попелу</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="user-message">Ваше повідомлення або враження від гри</label>
+            <textarea 
+              id="user-message" 
+              name="user_message" 
+              rows="4" 
+              placeholder="Напишіть ваші враження від проходження, улюблений білд чи локацію..."
+            ></textarea>
+          </div>
+
+          <fieldset class="form-group radio-group">
+            <legend>Бажаний спосіб зворотного зв'язку:</legend>
+            <div class="choice-options">
+              <div class="choice-item">
+                <input type="radio" id="contact-email" name="contact_method" value="email" checked>
+                <label for="contact-email">Відповісти на Email</label>
+              </div>
+              <div class="choice-item">
+                <input type="radio" id="contact-discord" name="contact_method" value="discord">
